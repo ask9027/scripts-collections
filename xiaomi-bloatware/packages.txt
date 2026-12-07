@@ -30,3 +30,5 @@ com.mipay.wallet.in
 com.snapchat.android
 com.sukhavati.gotoplaying.bubble.BubbleShooter.mint
 com.preff.kb.xm
+com.micredit.in
+
